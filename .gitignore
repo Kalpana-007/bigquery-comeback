@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# dbt
+target/
+dbt_packages/
+logs/
+
+# GCP credentials — never commit these
+*.json
+!dbt_project/*.json
+service-account*.json
+*-key.json
+
+# OS
+.DS_Store
